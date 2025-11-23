@@ -1,0 +1,7 @@
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\bin\Debug\LinkedQueues.exe.config
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\bin\Debug\LinkedQueues.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\bin\Debug\LinkedQueues.pdb
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\obj\Debug\LinkedQueues.csproj.AssemblyReference.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\obj\Debug\LinkedQueues.csproj.CoreCompileInputs.cache
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\obj\Debug\LinkedQueues.exe
+C:\Users\FC Technologies\Documents\Visual Studio 2022\LinkedQueues\LinkedQueues\obj\Debug\LinkedQueues.pdb
